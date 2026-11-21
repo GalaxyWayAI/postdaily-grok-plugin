@@ -25,7 +25,7 @@ Change or revoke the connection any time in PostDaily under
 
 ## What you get
 
-- **PostDaily's MCP server** (`https://mcp.postdaily.app/mcp`): up to 20 tools
+- **PostDaily's MCP server** (`https://mcp.postdaily.app/mcp`): up to 22 tools
   for channels, posts, the queue, media and analytics, and prompts such as
   planning a week of posts. Auth is OAuth; there is no API key to configure.
 - **Skills**

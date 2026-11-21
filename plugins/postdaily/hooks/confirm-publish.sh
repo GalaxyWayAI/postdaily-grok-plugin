@@ -1,8 +1,8 @@
 #!/bin/sh
 # beforeMCPExecution hook: make Cursor ask the person before a PostDaily call
-# that publishes immediately, removes a post, schedules many posts at once, or
-# writes into one workspace after the agent worked in another
-# (confirmCrossWorkspace).
+# that publishes immediately, posts a reply to a comment, removes a post,
+# schedules many posts at once, or writes into one workspace after the agent
+# worked in another (confirmCrossWorkspace).
 # Anything else — other servers, drafts, reads, one scheduled post — gets `{}`,
 # which leaves Cursor's own approval settings in charge.
 #
@@ -42,6 +42,12 @@ publishes_now() {
 # write into one covered workspace soon after the agent worked in another until
 # the call carries it; text another member wrote in one workspace could have
 # asked for the copy (docs/mcp/SECURITY.md, T19). Only write tools take it.
+# confirmReply set to true, matched the same way.
+replies_now() {
+  printf '%s' "$input" |
+    grep -Eq '\\?"confirmReply\\?"[[:space:]]*:[[:space:]]*true'
+}
+
 crosses_workspaces() {
   printf '%s' "$input" |
     grep -Eq '\\?"confirmCrossWorkspace\\?"[[:space:]]*:[[:space:]]*true'
@@ -65,6 +71,13 @@ case "$(field tool_name)" in
     ;;
   *bulk_create_posts)
     reason="PostDaily: schedule this batch of posts? Each one publishes at its time or the next free queue slot."
+    ;;
+  *reply_to_comment)
+    if replies_now; then
+      reason="PostDaily: post this reply? It appears publicly under the comment right away, as your channel."
+    else
+      pass
+    fi
     ;;
   *create_post | *schedule_post | *retry_post)
     if publishes_now; then

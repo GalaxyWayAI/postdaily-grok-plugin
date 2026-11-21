@@ -2,6 +2,11 @@
 
 All notable changes to this plugin are documented here.
 
+## 1.1.2
+
+- The confirmation hook also asks before `reply_to_comment` posts a reply
+  (`confirmReply: true`): a reply appears publicly under the comment at once.
+
 ## 1.1.1
 
 - The confirmation hook also asks before a write that carries
