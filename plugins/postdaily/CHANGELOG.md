@@ -2,6 +2,19 @@
 
 All notable changes to this plugin are documented here.
 
+## 1.1.3
+
+- Cursor is now Grok Build: the README, the description and the `posting`
+  skill name the app and its current menus (**Customize → MCPs → Sign In**).
+- The MCP server sets `"placement": "server"`, so Grok Bot shows a sign-in
+  card and Grok Build reaches the server through its hosted connector.
+- The README describes exactly what the hook asks about, and that PostDaily's
+  server is what refuses an unconfirmed publish, reply or cross-workspace
+  write.
+- `hooks/confirm-publish.sh` is no longer executable; it always ran through
+  `sh`.
+- `posting`: the agent's own yes-check, not the hook, is the guard.
+
 ## 1.1.2
 
 - The confirmation hook also asks before `reply_to_comment` posts a reply

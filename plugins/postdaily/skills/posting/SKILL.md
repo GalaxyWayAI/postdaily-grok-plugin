@@ -7,8 +7,9 @@ description: Use when the user wants to write, draft, schedule, publish, resched
 
 PostDaily's tools come from the `postdaily` MCP server this plugin adds. If
 they are not available yet, the user has not signed in: ask them to open
-Cursor Settings → Customize → MCPs and select Authenticate next to
-postdaily. PostDaily opens in the browser to choose workspaces and an access
+Customize in the Grok Build sidebar (the app was called Cursor before
+2026-11-30), choose MCPs and select Sign In next to postdaily (in Grok Bot,
+Connect on the PostDaily card). PostDaily opens in the browser to choose workspaces and an access
 level; after that the tools just work.
 
 ## Before writing anything
@@ -39,8 +40,8 @@ level; after that the tools just work.
   the workspace's timezone — say which timezone you used.
 - **Publishing right now** (`mode: "now"`) and `retry_post` need
   `confirmPublish: true`. Before sending it, show the exact text, media and
-  channels and get a clear yes. The plugin also asks the user in Cursor
-  before the call goes out.
+  channels and get a clear yes. The plugin's hook may also ask the user, but
+  do not rely on it: your own yes-check is what stops a mistaken publish.
 - If a result has `outcome: "needs_confirmation"` because of warnings, show the
   warnings, and only re-send with `confirmWarnings: true` if the user agrees.
 - **Replying to a comment** (`reply_to_comment`) posts publicly under it at
@@ -73,5 +74,6 @@ level; after that the tools just work.
 
 A connection is Full access, Drafts only or Read only, and only sees the tools
 its level allows. If a tool you need is missing, tell the user to reconnect
-with a higher level: open postdaily under Cursor Settings → Customize → MCPs,
-select Logout, then Authenticate again and choose it on the consent page.
+with a higher level: disconnect Cursor in PostDaily under Settings → AI agents
+(Grok Build still connects under that name), then select Sign In next to
+postdaily under Customize → MCPs and choose the level on the consent page.

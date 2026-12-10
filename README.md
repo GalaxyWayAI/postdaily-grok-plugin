@@ -1,11 +1,15 @@
-# PostDaily for Cursor
+# PostDaily for Grok Build (Cursor)
 
-Draft, schedule and publish social media posts from Cursor with
+Draft, schedule and publish social media posts from Grok Build with
 [PostDaily](https://www.postdaily.app) — Instagram, Facebook, TikTok, YouTube,
 X, Threads, Pinterest, Bluesky and Mastodon. Publishing a post immediately
 always asks for your confirmation first.
 
 You need a PostDaily account with at least one connected social channel.
+
+Grok Build is the Cursor desktop app under its new name (xAI renamed it on
+2026-11-30). It still reads `~/.cursor` and the Cursor plugin format, so
+everything here works in both.
 
 The plugin is in [`plugins/postdaily`](./plugins/postdaily): its
 [README](./plugins/postdaily/README.md) covers what it does, what it runs and
@@ -13,9 +17,8 @@ what it sends.
 
 ## Install
 
-- **Cursor Marketplace**: open **Cursor Settings → Customize**, select
-  **Browse Marketplace**, search for PostDaily and select **Install**, or run
-  `/add-plugin postdaily` in chat.
+- **Marketplace** (once listed): open **Customize** in the sidebar, select
+  **Browse Marketplace**, search for PostDaily and select **Install**.
 - **Team marketplace**: an admin can add
   `https://github.com/mehedihasan2810/postdaily-cursor-plugin` under
   **Dashboard → Plugins & MCPs → Add Marketplace → Import from Repo**.
@@ -26,12 +29,20 @@ what it sends.
   cp -R postdaily-cursor-plugin/plugins/postdaily ~/.cursor/plugins/local/postdaily
   ```
 
-  then run **Developer: Reload Window**.
+  then restart Grok Build.
 
-Then, in **Cursor Settings → Customize → MCPs**, select **Authenticate**
-next to **postdaily**. PostDaily opens in your browser: pick the workspaces
-Cursor may use and what it can do (Full access, Drafts only or Read only).
-Change or revoke it any time in PostDaily under **Settings → AI agents**.
+Then open **Customize** in the sidebar, choose **MCPs** (or the PostDaily
+plugin) and select **Sign In** next to **postdaily**. PostDaily opens in your
+browser: pick the workspaces Grok Build may use and what it can do (Full access, Drafts only or Read only).
+Change or revoke the connection any time in PostDaily under
+**Settings → AI agents**, where Grok Build is listed as **Cursor**.
+
+The server entry in `plugins/postdaily/mcp.json` sets `"placement": "server"`,
+which Grok Bot needs to show a sign-in card (Cursor added the same field to
+its Buffer, Trello and beehiiv plugins in cursor/plugins#438). A local copy of
+the plugin cannot use a hosted server: to try the plugin from a clone, also
+add `https://mcp.postdaily.app/mcp` with **Add to Grok Build** under
+**Settings → AI agents** in PostDaily.
 
 ## Development
 

@@ -1,27 +1,29 @@
 # PostDaily
 
-Cursor plugin that drafts, schedules and publishes social media posts with
-[PostDaily](https://www.postdaily.app) — Instagram, Facebook, TikTok, YouTube,
-X, Threads, Pinterest, Bluesky and Mastodon. Ask in plain words, check a post
-against each network's limits before it is saved, attach images and videos
-from your machine, and turn a release into posts. Publishing a post
-immediately always asks for your confirmation first.
+Grok Build (formerly Cursor) plugin that drafts, schedules and publishes
+social media posts with [PostDaily](https://www.postdaily.app) — Instagram,
+Facebook, TikTok, YouTube, X, Threads, Pinterest, Bluesky and Mastodon. Ask in
+plain words, check a post against each network's limits before it is saved,
+attach images and videos from your machine, and turn a release into posts.
+Publishing a post immediately always asks for your confirmation first.
 
 You need a PostDaily account with at least one connected social channel.
 
 ## Install and connect
 
-1. Open **Cursor Settings → Customize**, select **Browse Marketplace**,
-   search for **PostDaily** and select **Install**. Or run
-   `/add-plugin postdaily` in chat.
-2. In **Cursor Settings → Customize → MCPs**, select **Authenticate** next to
-   **postdaily**.
-3. PostDaily opens in your browser: sign in, pick the workspaces Cursor may
-   use and what it can do (Full access, Drafts only or Read only).
+1. Open **Customize** in the Grok Build sidebar, select **Browse
+   Marketplace**, search for **PostDaily** and select **Install**.
+2. On the PostDaily plugin page (or under **Customize → MCPs**), select
+   **Sign In** next to **postdaily**.
+3. PostDaily opens in your browser: sign in, pick the workspaces Grok Build
+   may use and what it can do (Full access, Drafts only or Read only).
+
+The same plugin works in **Grok Bot**: install it there and select **Connect**
+on its PostDaily card. The server is declared with `"placement": "server"`, so
+Grok Build and Grok Bot reach it through their hosted connector.
 
 Change or revoke the connection any time in PostDaily under
-**Settings → AI agents**. To sign out in Cursor, open **postdaily** under
-**Customize → MCPs** and select **Logout**.
+**Settings → AI agents**, where Grok Build is listed as **Cursor**.
 
 ## What you get
 
@@ -34,12 +36,17 @@ Change or revoke the connection any time in PostDaily under
   - `local-media`: attach an image, video or PDF from your machine.
   - `release-posts`: turn release notes, or a repository's recent changes,
     into per-network drafts announcing a release.
-- **A confirmation hook** (`beforeMCPExecution`): Cursor asks you before a
-  PostDaily call publishes immediately, retries a failed post, deletes or
-  cancels a post, schedules a batch, or writes into one of your workspaces
-  just after working in another. Drafts, reads and a single scheduled
-  post follow your usual Cursor settings, and other MCP servers are never
-  touched.
+- **A confirmation hook** (`beforeMCPExecution`): where the app runs plugin
+  hooks on your computer, it asks you before a PostDaily call publishes
+  immediately (`confirmPublish: true`, including a retry), posts a reply to a
+  comment (`confirmReply: true`), deletes or cancels a post, schedules a
+  batch, or writes into one of your workspaces just after working in another
+  (`confirmCrossWorkspace: true`). Drafts, reads and a single scheduled post
+  get no opinion from it, so your usual settings apply, and other MCP servers
+  are never touched. The hook only adds a prompt: if your settings already
+  allow PostDaily's tools, the app may not show it. PostDaily's server refuses
+  to publish now, reply or cross workspaces unless the call carries that
+  confirmation, and the `posting` skill sends it only after your clear yes.
 
 ## What this plugin runs and sends
 
@@ -55,7 +62,7 @@ Change or revoke the connection any time in PostDaily under
   a file's size and type (`wc`, `file`) and upload it with `curl` to the
   one-time URL PostDaily returns. `release-posts` reads the repository with
   `git` and, when installed, `gh`, or works from release notes you paste.
-  Cursor asks before running commands under your usual settings.
+  Grok Build asks before running commands under your usual settings.
 - No telemetry, no credentials stored by the plugin, no other downloads.
 
 ## Notes

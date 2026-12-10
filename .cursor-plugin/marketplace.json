@@ -5,13 +5,13 @@
     "email": "support@postdaily.app"
   },
   "metadata": {
-    "description": "PostDaily's plugins for Cursor."
+    "description": "PostDaily's plugins for Grok Build (formerly Cursor)."
   },
   "plugins": [
     {
       "name": "postdaily",
       "source": "./plugins/postdaily",
-      "description": "Draft, schedule and publish social posts from Cursor with PostDaily."
+      "description": "Draft, schedule and publish social posts from Grok Build (formerly Cursor) with PostDaily."
     }
   ]
 }
