@@ -68,8 +68,9 @@ level; after that the tools just work.
 
 ## After saving
 
-- Give the user what the tool returned: the post ids, the scheduled times and
-  any link into PostDaily, so they can review it there.
+- Tell the user in plain words what happened: which channels, the scheduled
+  times and any link into PostDaily, so they can review it there. Don't paste
+  raw tool output, JSON or ids unless they ask.
 - To move a scheduled post, use `schedule_post` with a new time. To take one
   back to drafts, `schedule_post` with `mode: "draft"`. `cancel_post` and
   `delete_post` need the user's go-ahead first.

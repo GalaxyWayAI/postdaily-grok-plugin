@@ -2,6 +2,11 @@
 
 All notable changes to this plugin are documented here.
 
+## 1.1.5
+
+- `posting`: answer in plain words instead of pasting raw tool output (a
+  Grok Build cloud chat pasted list_channels' JSON as its answer).
+
 ## 1.1.4
 
 - The repository moved to `GalaxyWayAI/postdaily-grok-plugin` (Galaxyway AI
