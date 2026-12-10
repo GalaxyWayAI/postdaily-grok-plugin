@@ -6,8 +6,8 @@ All notable changes to this plugin are documented here.
 
 - Cursor is now Grok Build: the README, the description and the `posting`
   skill name the app and its current menus (**Customize → MCPs → Sign In**).
-- The MCP server sets `"placement": "server"`, so Grok Bot shows a sign-in
-  card and Grok Build reaches the server through its hosted connector.
+- The MCP server sets `"placement": "server"`, which Grok Bot needs to offer
+  a sign-in for a plugin's server (cursor/plugins#438).
 - The README describes exactly what the hook asks about, and that PostDaily's
   server is what refuses an unconfirmed publish, reply or cross-workspace
   write.

@@ -8,8 +8,8 @@ description: Use when the user wants to write, draft, schedule, publish, resched
 PostDaily's tools come from the `postdaily` MCP server this plugin adds. If
 they are not available yet, the user has not signed in: ask them to open
 Customize in the Grok Build sidebar (the app was called Cursor before
-2026-11-30), choose MCPs and select Sign In next to postdaily (in Grok Bot,
-Connect on the PostDaily card). PostDaily opens in the browser to choose workspaces and an access
+2026-11-30), choose MCPs and select Sign In next to postdaily, or use the
+sign-in prompt the app shows for PostDaily. PostDaily opens in the browser to choose workspaces and an access
 level; after that the tools just work.
 
 ## Before writing anything

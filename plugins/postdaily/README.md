@@ -18,9 +18,9 @@ You need a PostDaily account with at least one connected social channel.
 3. PostDaily opens in your browser: sign in, pick the workspaces Grok Build
    may use and what it can do (Full access, Drafts only or Read only).
 
-The same plugin works in **Grok Bot**: install it there and select **Connect**
-on its PostDaily card. The server is declared with `"placement": "server"`, so
-Grok Build and Grok Bot reach it through their hosted connector.
+The server is declared with `"placement": "server"`, which Grok Bot needs to
+offer a sign-in for a plugin's server (cursor/plugins#438). Sign in from the
+prompt the app shows for PostDaily.
 
 Change or revoke the connection any time in PostDaily under
 **Settings → AI agents**, where Grok Build is listed as **Cursor**.
