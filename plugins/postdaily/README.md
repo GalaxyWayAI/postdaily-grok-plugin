@@ -18,9 +18,14 @@ You need a PostDaily account with at least one connected social channel.
 3. PostDaily opens in your browser: sign in, pick the workspaces Grok Build
    may use and what it can do (Full access, Drafts only or Read only).
 
-The server is declared with `"placement": "server"`, which Grok Bot needs to
-offer a sign-in for a plugin's server (cursor/plugins#438). Sign in from the
-prompt the app shows for PostDaily.
+The server is declared with `"placement": "server"`, like Cursor's own
+third-party plugins (Buffer, Trello and others): Grok Build and Grok Bot reach
+it through their hosted connector, and Grok Bot needs this to offer a sign-in
+(cursor/plugins#438). On the plugin's page select **Authenticate**. It then
+works in **Grok Bot** and in Grok Build chats you start with **Run in Cloud**.
+A local ("This Mac") Grok Build chat does not load hosted servers: for local
+chats, also add `https://mcp.postdaily.app/mcp` with **Add to Grok Build**
+under **Settings → AI agents** in PostDaily.
 
 Change or revoke the connection any time in PostDaily under
 **Settings → AI agents**, where Grok Build is listed as **Cursor**.

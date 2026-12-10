@@ -8,8 +8,13 @@ description: Use when the user wants to write, draft, schedule, publish, resched
 PostDaily's tools come from the `postdaily` MCP server this plugin adds. If
 they are not available yet, the user has not signed in: ask them to open
 Customize in the Grok Build sidebar (the app was called Cursor before
-2026-11-30), choose MCPs and select Sign In next to postdaily, or use the
-sign-in prompt the app shows for PostDaily. PostDaily opens in the browser to choose workspaces and an access
+2026-11-30), open the PostDaily plugin and select Authenticate (or Sign In).
+The plugin's server runs on Grok Build's hosted connector: it works in Grok Bot
+and in Grok Build chats run in the cloud (**Run in Cloud**), but a local
+("This Mac") chat does not load it. If the plugin shows as connected and the
+tools are still missing in a local chat, tell the user to start the chat with
+Run in Cloud, or to add the server for local chats with **Add to Grok Build**
+under Settings → AI agents in PostDaily. PostDaily opens in the browser to choose workspaces and an access
 level; after that the tools just work.
 
 ## Before writing anything
