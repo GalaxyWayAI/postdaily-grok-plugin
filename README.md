@@ -19,23 +19,18 @@ what it sends.
 
 - **Marketplace** (once listed): open **Customize** in the sidebar, select
   **Browse Marketplace**, search for PostDaily and select **Install**.
+- **From GitHub**: in **Customize**, select **Add Marketplace → From GitHub
+  Repository**, enter `https://github.com/GalaxyWayAI/postdaily-grok-plugin`,
+  then open PostDaily and select **Add to Grok Build**.
 - **Team marketplace**: an admin can add
-  `https://github.com/mehedihasan2810/postdaily-cursor-plugin` under
+  `https://github.com/GalaxyWayAI/postdaily-grok-plugin` under
   **Dashboard → Plugins & MCPs → Add Marketplace → Import from Repo**.
-- **Local**:
 
-  ```bash
-  git clone https://github.com/mehedihasan2810/postdaily-cursor-plugin.git
-  cp -R postdaily-cursor-plugin/plugins/postdaily ~/.cursor/plugins/local/postdaily
-  ```
-
-  then restart Grok Build.
-
-Then open **Customize** in the sidebar, choose **MCPs** (or the PostDaily
-plugin) and select **Sign In** next to **postdaily**. PostDaily opens in your
-browser: pick the workspaces Grok Build may use and what it can do (Full access, Drafts only or Read only).
-Change or revoke the connection any time in PostDaily under
-**Settings → AI agents**, where Grok Build is listed as **Cursor**.
+Then, on the PostDaily plugin page, select **Authenticate**. PostDaily opens
+in your browser: pick the workspaces Grok Build may use and what it can do
+(Full access, Drafts only or Read only). Change or revoke the connection any
+time in PostDaily under **Settings → AI agents**, where Grok Build is listed
+as **Cursor**.
 
 The server entry in `plugins/postdaily/mcp.json` sets `"placement": "server"`,
 which Grok Bot needs to show a sign-in card (Cursor added the same field to

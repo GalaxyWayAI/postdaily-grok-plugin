@@ -2,6 +2,14 @@
 
 All notable changes to this plugin are documented here.
 
+## 1.1.4
+
+- The repository moved to `GalaxyWayAI/postdaily-grok-plugin` (Galaxyway AI
+  Ltd, the company behind PostDaily). The old
+  `mehedihasan2810/postdaily-cursor-plugin` address redirects.
+- `posting`: publish now only after the exact text was shown in this
+  conversation.
+
 ## 1.1.3
 
 - Cursor is now Grok Build: the README, the description and the `posting`

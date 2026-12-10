@@ -45,7 +45,9 @@ level; after that the tools just work.
   the workspace's timezone — say which timezone you used.
 - **Publishing right now** (`mode: "now"`) and `retry_post` need
   `confirmPublish: true`. Before sending it, show the exact text, media and
-  channels and get a clear yes. The plugin's hook may also ask the user, but
+  channels in this conversation and get a clear yes. For a saved post you
+  have not shown yet, call without `confirmPublish` first and show the text
+  it returns. The plugin's hook may also ask the user, but
   do not rely on it: your own yes-check is what stops a mistaken publish.
 - If a result has `outcome: "needs_confirmation"` because of warnings, show the
   warnings, and only re-send with `confirmWarnings: true` if the user agrees.
