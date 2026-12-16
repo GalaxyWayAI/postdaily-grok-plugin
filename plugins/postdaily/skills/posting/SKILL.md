@@ -81,7 +81,9 @@ level; after that the tools just work.
 ## Access levels
 
 A connection is Full access, Drafts only or Read only, and only sees the tools
-its level allows. If a tool you need is missing, tell the user to reconnect
-with a higher level: disconnect Cursor in PostDaily under Settings → AI agents
-(Grok Build still connects under that name), then select Sign In next to
-postdaily under Customize → MCPs and choose the level on the consent page.
+its level allows. If a tool or a workspace you need is missing, tell the user
+to open https://www.postdaily.app/settings/agents, select **Edit** next to
+Cursor (Grok Build's name there) and choose a higher level or tick the
+workspace. It applies on the next request. Don't tell them to disconnect or
+reconnect for this. If a tool is still missing afterwards, ask them to start a
+new chat.

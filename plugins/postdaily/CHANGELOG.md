@@ -2,6 +2,12 @@
 
 All notable changes to this plugin are documented here.
 
+## 1.1.6
+
+- `posting`: to get more access or another workspace, the agent now points to
+  **Edit** in PostDaily under Settings → AI agents instead of asking you to
+  disconnect and sign in again.
+
 ## 1.1.5
 
 - `posting`: answer in plain words instead of pasting raw tool output (a
