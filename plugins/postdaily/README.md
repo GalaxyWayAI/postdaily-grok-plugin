@@ -2,7 +2,7 @@
 
 Grok Build (formerly Cursor) plugin that drafts, schedules and publishes
 social media posts with [PostDaily](https://www.postdaily.app) — Instagram,
-Facebook, TikTok, YouTube, X, Threads, Pinterest, Bluesky and Mastodon. Ask in
+Facebook, TikTok, YouTube, LinkedIn, X, Threads, Pinterest, Bluesky and Mastodon. Ask in
 plain words, check a post against each network's limits before it is saved,
 attach images and videos from your machine, and turn a release into posts.
 Publishing a post immediately always asks for your confirmation first.

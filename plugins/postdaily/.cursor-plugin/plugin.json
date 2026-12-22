@@ -1,11 +1,11 @@
 {
   "name": "postdaily",
   "displayName": "PostDaily",
-  "version": "1.1.6",
+  "version": "1.1.7",
   "minClientVersions": {
     "cursor": "3.13.0"
   },
-  "description": "Draft, schedule and publish social media posts from Grok Build (formerly Cursor) with PostDaily — Instagram, Facebook, TikTok, YouTube, X, Threads, Pinterest, Bluesky and Mastodon. Attach local images and videos, turn a release into posts, and confirm before anything publishes.",
+  "description": "Draft, schedule and publish social media posts from Grok Build (formerly Cursor) with PostDaily — Instagram, Facebook, TikTok, YouTube, LinkedIn, X, Threads, Pinterest, Bluesky and Mastodon. Attach local images and videos, turn a release into posts, and confirm before anything publishes.",
   "author": {
     "name": "PostDaily",
     "email": "support@postdaily.app"

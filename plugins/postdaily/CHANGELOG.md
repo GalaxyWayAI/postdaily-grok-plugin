@@ -2,6 +2,14 @@
 
 All notable changes to this plugin are documented here.
 
+## 1.1.7
+
+- LinkedIn is a supported network again, for personal profiles and Company
+  Pages; `release-posts` writes for it.
+- `posting`: to get more access or another workspace, the agent names the
+  current button in PostDaily: the **⋯** menu next to the app, then
+  **Change access…**.
+
 ## 1.1.6
 
 - `posting`: to get more access or another workspace, the agent now points to

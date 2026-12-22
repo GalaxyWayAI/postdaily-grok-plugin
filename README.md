@@ -1,7 +1,7 @@
 # PostDaily for Grok Build (Cursor)
 
 Draft, schedule and publish social media posts from Grok Build with
-[PostDaily](https://www.postdaily.app) — Instagram, Facebook, TikTok, YouTube,
+[PostDaily](https://www.postdaily.app) — Instagram, Facebook, TikTok, YouTube, LinkedIn,
 X, Threads, Pinterest, Bluesky and Mastodon. Publishing a post immediately
 always asks for your confirmation first.
 
