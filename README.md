@@ -17,7 +17,9 @@ what it sends.
 
 ## Install
 
-- **Marketplace** (once listed): open **Customize** in the sidebar, select
+- **Marketplace**: open
+  [PostDaily in the Cursor Marketplace](https://cursor.com/marketplace/postdaily)
+  and add it. Or, in the app, open **Customize** in the sidebar, select
   **Browse Marketplace**, search for PostDaily and select **Install**.
 - **From GitHub**: in **Customize**, select **Add Marketplace → From GitHub
   Repository**, enter `https://github.com/GalaxyWayAI/postdaily-grok-plugin`,
@@ -34,10 +36,11 @@ as **Cursor**.
 
 The server entry in `plugins/postdaily/mcp.json` sets `"placement": "server"`,
 which Grok Bot needs to show a sign-in card (Cursor added the same field to
-its Buffer, Trello and beehiiv plugins in cursor/plugins#438). A local copy of
-the plugin cannot use a hosted server: to try the plugin from a clone, also
-add `https://mcp.postdaily.app/mcp` with **Add to Grok Build** under
-**Settings → AI agents** in PostDaily.
+its Buffer, Trello and beehiiv plugins in cursor/plugins#438). The plugin then
+works in Grok Bot and in chats you start with **Run in Cloud**. Chats on your
+own computer, and a local copy of the plugin, cannot use a hosted server: for
+those, also add `https://mcp.postdaily.app/mcp` with **Add to Grok Build**
+under **Settings → AI agents** in PostDaily.
 
 ## Development
 

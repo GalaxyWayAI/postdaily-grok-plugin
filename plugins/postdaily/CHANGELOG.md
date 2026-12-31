@@ -2,6 +2,15 @@
 
 All notable changes to this plugin are documented here.
 
+## 1.1.8
+
+- `posting`: when PostDaily's tools are missing in a chat on your own computer,
+  the agent says first that the plugin works in cloud chats, and names the two
+  ways on: **Run in Cloud**, or **Add to Grok Build** in PostDaily. It used to
+  ask you to sign in, which does not help there.
+- The README says the same, as a step of its own, and gives the current number
+  of tools.
+
 ## 1.1.7
 
 - LinkedIn is a supported network again, for personal profiles and Company

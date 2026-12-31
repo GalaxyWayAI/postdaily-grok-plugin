@@ -5,17 +5,33 @@ description: Use when the user wants to write, draft, schedule, publish, resched
 
 # Posting with PostDaily
 
-PostDaily's tools come from the `postdaily` MCP server this plugin adds. If
-they are not available yet, the user has not signed in: ask them to open
-Customize in the Grok Build sidebar (the app was called Cursor before
-2026-11-30), open the PostDaily plugin and select Authenticate (or Sign In).
-The plugin's server runs on Grok Build's hosted connector: it works in Grok Bot
-and in Grok Build chats run in the cloud (**Run in Cloud**), but a local
-("This Mac") chat does not load it. If the plugin shows as connected and the
-tools are still missing in a local chat, tell the user to start the chat with
-Run in Cloud, or to add the server for local chats with **Add to Grok Build**
-under Settings → AI agents in PostDaily. PostDaily opens in the browser to choose workspaces and an access
-level; after that the tools just work.
+PostDaily's tools come from the `postdaily` MCP server this plugin adds. It
+runs on Grok Build's hosted connector (the app was called Cursor before
+2026-11-30), so it works in Grok Bot and in Grok Build chats run in the cloud.
+A chat on the user's own computer ("This Mac", or any other local chat) never
+loads it, even when the plugin's page says Connected.
+
+If the tools are missing, work out where this chat runs before you say
+anything about signing in. macOS or Windows means the user's own computer.
+Cloud chats run on Linux, but Linux can also be the user's own computer.
+
+- **On the user's own computer:** signing in to the plugin does not help, so
+  don't suggest it. Say that the plugin works in cloud chats, and give these
+  two ways on:
+  1. Start a new chat with **Run in Cloud**.
+  2. To use PostDaily in chats on this computer, open
+     https://www.postdaily.app/settings/agents, choose **Grok Build (Cursor)**
+     and select **Add to Grok Build**. Then open **Customize → MCPs** in the
+     app and select **Sign In** next to **postdaily**. This is a separate
+     connection from the plugin's. If **postdaily** is already listed there
+     and asks for a sign-in, only that last step is needed.
+- **In the cloud or in Grok Bot:** the user has not signed in yet. Ask them to
+  open **Customize** in the Grok Build sidebar, open the PostDaily plugin and
+  select **Authenticate** (or **Sign In**); Grok Bot shows a sign-in card.
+- **If you can't tell,** say which chats the plugin works in, then give both.
+
+Signing in opens PostDaily in the browser to choose workspaces and an access
+level. After that the tools just work.
 
 ## Before writing anything
 
